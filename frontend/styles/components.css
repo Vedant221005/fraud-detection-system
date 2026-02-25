@@ -1,0 +1,39 @@
+.cn {
+  @apply inline-flex;
+}
+
+.btn-primary {
+  @apply px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200;
+}
+
+.btn-secondary {
+  @apply px-4 py-2 bg-gray-700 text-white rounded-lg hover:bg-gray-800 transition-colors duration-200;
+}
+
+.card {
+  @apply bg-[#1a202c] border border-[#2d3748] rounded-xl p-6 shadow-lg;
+}
+
+.card-hover {
+  @apply card hover:border-blue-500 hover:shadow-xl transition-all duration-300;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent;
+}
+
+.badge-high {
+  @apply bg-red-500/20 text-red-400 px-3 py-1 rounded-full text-sm font-medium;
+}
+
+.badge-low {
+  @apply bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm font-medium;
+}
+
+.input-field {
+  @apply w-full bg-[#2d3748] border border-[#3d4758] text-foreground px-4 py-2 rounded-lg placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/30 transition-all;
+}
+
+.loading-spinner {
+  @apply inline-block animate-spin rounded-full h-5 w-5 border-2 border-gray-700 border-t-blue-500;
+}
